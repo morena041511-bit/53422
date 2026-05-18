@@ -1,0 +1,4 @@
+nombre: reporte_mensual;
+tipo: texto;
+descripcion: este texto no tiene comillas y va a fallar;
+autor: moren;

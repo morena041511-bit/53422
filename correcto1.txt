@@ -1,0 +1,6 @@
+nombre: reporte_final;
+tipo: texto;
+tamaño: 1024;
+creado: 2026-05-18;
+autor: moren;
+etiquetas: [utn, ssl, tarea];

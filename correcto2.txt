@@ -1,0 +1,6 @@
+nombre: backup_sistema;
+tipo: binario;
+creado: 2026-05-18 18:30:15;
+modificado: 2026-05-18;
+descripcion: "copia de seguridad completa del servidor";
+etiquetas: [seguridad, utn, sistema, mendoza];
